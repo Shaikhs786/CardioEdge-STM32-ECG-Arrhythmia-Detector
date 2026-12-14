@@ -69,7 +69,17 @@ Evaluated on **20,000 unseen test beats** (`16,000` Normal, `4,000` Arrhythmia):
 - **Green (`RL`):** Right Forearm or Lower Right Abdomen (Right-Leg Drive reference)
 
 ---
+---
 
+## 👨‍💻 Developed By
+
+**Shaikh Suleman Daud**  
+**Santosh S. Puri**  
+Electronics & Telecommunication Engineering  
+MGM's College of Engineering, Nanded
+
+> *Note: CardioEdge is an educational and research prototype and is not a certified medical device.*
+> 
 ## 🛠️ Build & Flash Instructions
 
 ```bash
